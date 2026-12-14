@@ -7,6 +7,7 @@ This repository contains my personal software projects built for learning, pract
 - Sanctus Caelum - Ofificial Game Website
 - Anime Battle Gme - Playable Game with Java
 - App de menús - Shopping list and weekly menus with an AI assistant (Node + React)
+- [Spanish Sentiment API](api-sentiment) - Tells whether a Spanish review is positive or negative, with a model trained on real reviews (Python, FastAPI, scikit-learn, Docker) - [live demo](https://spanish-sentiment-api.onrender.com/docs)
 
 ## 🎯 Goal
 
